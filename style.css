@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+}
+
+header {
+    text-align: center;
+}
+
+nav {
+    background-color: black;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+}
+nav a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+}
+
+nav a:hover{
+    background-color: rgb(83, 83, 83);
+}
+
+.active {
+    background-color: rgb(83, 83, 83);
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.home {
+    text-align: center;
+}
+
+.home img {
+    margin-top: 10px;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: solid black;
+    object-fit: cover;
+}
+
+.home h2{
+    margin-top: 5px;
+    font-size: 30px;
+}
+
+.home p {
+    text-align: justify;
+}
+
+.home .content-box {
+    margin: auto;
+    border-radius: 5px;
+    border-top: 6px solid #6c757d;
+    max-width: 500px;
+}
+
+.about {
+    text-align: center;
+}
+
+.about .content-box {
+    margin: auto;
+    border-radius: 5px;
+    border-top: 6px solid #5a7d9a;
+    max-width: 500px;
+}
+
+.about img {
+    margin-top: 10px;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: solid black;
+    object-fit: cover;
+}
+
+.about h2{
+    margin-top: 5px;
+    font-size: 30px;
+}
+
+.about p {
+    text-align: justify;
+}
+
+.services {
+    text-align: center;
+}
+
+.services .content-box {
+    margin: auto;
+    border-radius: 5px;
+    border-top: 6px solid #495057;
+    max-width: 500px;
+}
+
+.services img {
+    margin-top: 10px;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: solid black;
+    object-fit: cover;
+}
+
+.services h2{
+    margin-top: 5px;
+    font-size: 30px;
+}
+
+.services p {
+    text-align: justify;
+}
+
+.contacts {
+    text-align: center;
+}
+
+.contacts .content-box {
+    margin: auto;
+    border-radius: 5px;
+    border-top: 6px solid #343a40;
+    max-width: 500px;
+}
+
+.contacts img {
+    margin-top: 10px;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: solid black;
+    object-fit: cover;
+}
+
+.contacts h2{
+    margin-top: 5px;
+    font-size: 30px;
+}
+
+.contacts p {
+    text-align: justify;
+}
+
+.contacts input{
+    width: 100%;
+    padding-bottom: 10px;
+}
+
+.contacts textarea{
+    width: 100%;
+}
+
+.contacts button {
+    width: 100%;
+    background: black;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.contacts button:hover{
+    background: rgb(51, 51, 51);
+}
